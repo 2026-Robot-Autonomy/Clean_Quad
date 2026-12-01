@@ -1,6 +1,6 @@
 # CleanQuad — PPO Navigation for an Autonomous Litter-Collecting Quadruped
 
-> **Course:** Robot Autonomy (2026) · **Group:** group-10
+> **Course:** Robot Autonomy (2026) · **Group:** group-10 · **[Presentation-Video](./final_combined.mp4)**  · **[Presentation-slides](./CleanQuad_Presentation_Stagewise_exact.pptx)**
 
 ---
 
